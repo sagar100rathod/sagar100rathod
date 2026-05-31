@@ -1,6 +1,6 @@
 # Hi there, I'm Sagar Rathod 👋
 
-**Machine Learning Engineer | Computer Vision Researcher | Applied Geospatial AI**
+**Geospatial AI/ML Engineer | Computer Vision Engineer | Applied Geospatial AI**
 
 I build deep learning solutions for computer vision and remote sensing, with a focus on semantic segmentation, object detection/tracking, spatial intelliegence and geospatial analytics.
 
@@ -10,7 +10,7 @@ I build deep learning solutions for computer vision and remote sensing, with a f
 
 - 🔬 Specializing in **Computer Vision, Deep Learning, and Spatial Intelligence**
 - 🛰️ Working with **satellite, aerial, drone and multispectral imagery**
-- 🤖 Experienced in **PyTorch, OpenCV, Hugging Face Accelerate**
+- 🤖 Experienced in **PyTorch, OpenCV, Transformers, Hugging Face and Multi-GPU Model Training.**
 - 📍 Interested in **Remote Sensing, Geospatial AI, and 3D Vision**
 - 📚 Passionate about research, open-source, and reproducible ML workflows
 
@@ -20,13 +20,14 @@ I build deep learning solutions for computer vision and remote sensing, with a f
 
 ### Languages
 - Python
-- SQL
 - C++
+- SQL
 
 ### Deep Learning
 - PyTorch
+- Transformers
 - PyTorch Lightning
-- Hugging Face Accelerate
+- HuggingFace
 - ONNX
 
 ### Computer Vision & Geospatial
